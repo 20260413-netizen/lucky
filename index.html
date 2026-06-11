@@ -1,1 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>행운 지수</title>
+    <style>
+        body {
+            text-align: center;
+            font-size: 2rem;
+            margin-top: 20%;
+        }
+    </style>
+</head>
+<body>
+    <p id="message">오늘의 행운 지수는..🍀</p>
+    <button onclick="showRandomMessage()">눌러서 확인하기</button>
 
+    <script>
+        function showRandomMessage() {
+            const messages = [
+                "0% 죽은자는 말이 없다..👻",
+                "1% 무엇이든 조심하세요.🙄",
+                "5% 살아있긴 하겠네요.😏",
+                "99% 하지만 남은 1%가 무엇이든 망칠수도..👀",
+                "100%! 무엇이든 도전해보세요!!😘"
+            ];
+            document.getElementById("message").innerText = messages[Math.floor(Math.random() * messages.length)];
+        }
+    </script>
+</body>
+</html>
